@@ -9,9 +9,13 @@ connectDB();
 const server = http.createServer(app);
 
 // Attach Socket.io with CORS restricted to the frontend origin.
+const socketCorsOrigin = process.env.NODE_ENV === 'production'
+  ? process.env.PRODUCTION_FRONTEND_URL || 'https://finpilot-smoky.vercel.app'
+  : process.env.FRONTEND_URL || 'http://localhost:5173';
+
 initIO(server, {
   cors: {
-    origin: process.env.FRONTEND_URL || 'http://localhost:5173',
+    origin: socketCorsOrigin,
     methods: ['GET', 'POST'],
     credentials: true,
   },

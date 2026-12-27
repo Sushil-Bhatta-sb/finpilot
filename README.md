@@ -10,7 +10,7 @@ FinPilot is designed for individual users who want a single, privacy‑respectin
 
 | Frontend | Backend API |
 |---|---|
-| [View Live App](https://finpilot-oiek-q4zxkmfqt-sushil-bhattas-projects.vercel.app/) | [API Base](https://finplot-rhir.onrender.com) |
+| [View Live App](https://finpilot-oiek-q4zxkmfqt-sushil-bhattas-projects.vercel.app/) | [API Base](https://finpilot-rhir.onrender.com) |
 
 ## Features
 
@@ -55,7 +55,7 @@ finpilot/
 │     └─ types/
 └─ docs/
    ├─ level-1/
-   ├─ level2/
+   ├─ level-2/
    └─ level-3/
 ```
 

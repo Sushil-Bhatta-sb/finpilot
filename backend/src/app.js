@@ -18,9 +18,13 @@ const app = express();
 
 // In production, restrict CORS to the deployed frontend origin.
 // In development, reflect the request origin so any localhost port works.
+const corsOrigin = process.env.NODE_ENV === 'production'
+  ? process.env.PRODUCTION_FRONTEND_URL || 'https://finpilot-smoky.vercel.app'
+  : process.env.FRONTEND_URL || true;
+
 app.use(
   cors({
-    origin: process.env.FRONTEND_URL || true,
+    origin: corsOrigin,
     credentials: true,
   })
 );
